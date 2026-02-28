@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui;
+  background: radial-gradient(circle at 20% 20%, #0f172a, #020617);
+  color: #e2e8f0;
+}
+
+/* smooth scroll */
+* {
+  box-sizing: border-box;
+}
+
+/* neon glow */
+.glow {
+  box-shadow: 0 0 25px rgba(56,189,248,0.25);
+}
+
+/* glass */
+.glass {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+}
